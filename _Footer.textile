@@ -1,4 +1,4 @@
-服务端server.properties的各行的意思
+服务端server.properties的各行的意思（常用 ）
 #Minecraft server properties
 #Mon Aug 04 22:08:17 CST 2025
 accepts-transfers=false
